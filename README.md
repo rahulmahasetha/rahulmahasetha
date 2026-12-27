@@ -7,7 +7,7 @@
 
 ## Hey, I'm Rahul 👋
 
-I'm a Computer Science student who builds software and apps for everyday life, mostly with the MERN stack and AI.
+I'm a Computer Science and Engineering student who builds software and apps for everyday life, mostly with the MERN stack and AI.
 
 I like making simple things that save people time. I also can't say no to a good DSA problem.
 
