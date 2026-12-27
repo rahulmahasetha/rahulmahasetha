@@ -35,23 +35,31 @@ Built with React, Node.js and MongoDB.
 <table>
   <tr>
     <td><b>Most often</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" height="40" alt="MongoDB, Express, React, Node.js" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="40" alt="React, Node.js, Express, MongoDB" /></td>
   </tr>
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" height="40" alt="C, C++, Java, Python, JavaScript, TypeScript" /></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" height="40" alt="JavaScript, TypeScript, Python, Java, C++" /></td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,html,css,tailwind,bootstrap" height="40" alt="Next.js, HTML, CSS, Tailwind CSS, Bootstrap" /></td>
+    <td><b>Frontend and mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,tailwind,flutter,dart" height="40" alt="HTML, CSS, Tailwind CSS, Flutter, Dart" /></td>
   </tr>
   <tr>
     <td><b>Backend and data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=django,fastapi,mysql,postgresql,firebase" height="40" alt="Django, FastAPI, MySQL, PostgreSQL, Firebase" /></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql" height="40" alt="FastAPI, PostgreSQL, MySQL" /><br />REST APIs, JWT</td>
   </tr>
   <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,docker,linux,ubuntu,vscode" height="40" alt="Git, Docker, Linux, Ubuntu, VS Code" /></td>
+    <td><b>GenAI</b></td>
+    <td>Gemini, Groq, LangGraph, RAG, ChromaDB</td>
+  </tr>
+  <tr>
+    <td><b>ML/DL</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,opencv" height="40" alt="PyTorch, OpenCV" /><br />OpenCV, CNNs, Transformers, Siamese Networks, ArcFace</td>
+  </tr>
+  <tr>
+    <td><b>Cloud and tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,jest,postman" height="40" alt="AWS, Docker, Kubernetes, Git, GitHub, Jest, Postman" /></td>
   </tr>
 </table>
 
